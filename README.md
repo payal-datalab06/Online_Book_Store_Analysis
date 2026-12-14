@@ -1,4 +1,3 @@
-::: {align="center"}
 # 📚 Online Book Store Data Analysis
 
 ### SQL • PostgreSQL • Power BI
