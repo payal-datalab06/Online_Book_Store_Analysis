@@ -45,9 +45,6 @@ The project uses three main data entities:
 The dashboard displays 500 books, 493 authors, 7 genres, 500 customers,
 and 500 orders. Customer records span 215 countries and 489 cities.
 
-> Add the original dataset source and licence before publishing. Only
-> upload raw data if redistribution is permitted.
-
 ## Dashboard Pages
 
 ### 1. Books & Publishing Overview
